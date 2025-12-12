@@ -1,0 +1,313 @@
+:root {
+    --yasil: #a1c927;
+    --qirmizi: #fd634d;
+}
+
+.qirmizi {color: var(--qirmizi)}
+.yasil { color: var(--yasil);}
+.boz {color: #e3e9e9;}
+.cwhite { color: #fff!important}
+.bg-qirmizi { background-color: var(--qirmizi);}
+.bg-yasil { background-color: var(--yasil);}
+.aleft {
+    text-align: left;
+    justify-self: left;
+}
+.acenter {
+    justify-self: center;
+    align-self: center;
+}
+.w100 {
+    width: 100%;
+}
+.mtop {
+    margin-top: 14px!important;
+}
+.aright {
+    text-align: right;
+    justify-self: right;
+}
+
+.col {
+    width: 100%;
+}
+input {
+    padding: 10px 30px;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+input:focus {
+    outline: none
+}
+input, button {
+    border: none
+}
+footer section {
+    padding: 14px;
+}
+button {
+    width: 182px;
+    color: white;
+    height: 49px;
+    border-radius: 3px;
+    background-color: #a2ca28;
+}
+
+header {
+    height: 100vh;
+    background: url("../img/bg-1.jpg") 55% 0%/cover;
+}
+nav {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 1.5em 0;
+}
+menu {
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Avenir Next Rounded Std";
+}
+menu li {
+    padding: 10px 30px;
+}
+.bg-white {
+    background-color: #fff;
+}
+
+#logo-text span {
+    font-size: 24px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: 500;
+    font-family: "Avenir Next Rounded Std";
+}
+#logo i {
+    font-size: 2em;
+}
+#logo-text hr {
+    height: 3px;
+    width: 38px;
+    background-color: var(--yasil);
+}
+#logo {
+    display: flex;
+    align-items: center;
+}
+#fitness-in-a-can {
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+    margin-top: 12vh;
+    text-align: right;
+    align-items: center;
+}
+
+h1 {
+    font-size: 2em;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-family: "Myriad Web Pro";
+}
+h2 {
+    font-size: 2em;
+    text-transform: uppercase;
+    color: #a2ca28;
+    font-weight: 300;
+    font-family: "Open Sans Variable";
+    text-align: center;
+}
+
+
+h3 {
+    font-size: 1.5em;
+    font-weight: 400;
+    font-family: "Open Sans Variable";
+}
+h4 {
+    font-size: 1em;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #fff;
+    font-family: "Myriad Web Pro";
+}
+
+article {
+    color: #fff;
+    padding: 2em 1em;
+    position: relative;
+        
+}
+article i {
+    font-size: 2em;
+    margin-bottom: 1em;
+}
+article a {
+    position: absolute;
+    bottom: 0;
+    padding-bottom: 20px;
+    
+}
+.row article a {
+    font-size: 14px;
+    font-family: "Proxima Nova";
+}
+
+article p {
+    font-size: 14px;
+    line-height: 24px;
+    font-family: "Open Sans Variable";
+    font-weight: light;
+}
+.info-text {
+    text-align: center;
+}
+.ikon i {
+    margin: 0 20px;
+}
+.info-text p {
+    font-size: 14px;
+    line-height: 26px;
+    color: #656e74;
+    font-weight: 400;
+    font-family: "Open Sans Variable";
+    text-align: center;
+}
+
+.info-text {
+    padding: 60px 40px 100px 40px;
+}
+.info-text p {
+    font-size: 14px;
+    color: #656e74;
+    font-weight: 400;
+    font-family: "Open Sans";
+}   
+.info-text a {
+    color: var(--yasil);
+    border-bottom: 1px solid var(--yasil);
+}
+
+
+
+.info-text i {
+    padding-top: 25px;
+    font-size: 1.5em;
+}
+#image-1{
+    background: url("/img/image-1.jpg") 35% 20%/cover;
+}
+#image-2{
+    background: url("/img/image-2.jpg") 35% 20%/cover;
+} 
+
+#image-3 {
+    background: url("/img/image-3.jpg") center/cover;
+    height: 50vh!important;
+
+}
+
+#image-4 {
+    background: url("/img/image-4.jpg") center/cover;
+    height: 50vh!important;
+
+}
+#image-5{
+        background: url("/img/image-5.jpg") center/cover;
+    height: 50vh!important;
+
+}
+#image-6{
+        background: url("/img/image-6.jpg") center/cover;
+    height: 50vh!important;
+
+}
+
+.footer-image{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+    background-image: url("/img/bg-2.jpg");
+}
+.footer-image h2 {
+    font-weight: 500;
+    color: white;
+    text-transform: initial;
+}
+.footer-image p {
+    text-align: center;
+}
+
+.vh50 {
+    height: 50vh!important;
+}
+
+/* desktop */
+@media only screen and (min-width: 768px) {
+    nav {
+        padding: 50px 40px;
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    menu { display: flex; }
+    h1 { font-size: 2em; }
+    header {
+        position: relative;
+    }
+    #fitness-in-a-can {
+        position: absolute;
+        align-items: initial;
+        margin: 0;
+        padding: 0;
+        left: 7em;
+        bottom: 10em;
+    }
+    .container {
+        max-width: 1180px;
+        margin: auto;
+    }
+    .row {
+        display: flex;
+    }
+    article i {
+        font-size: 3em;
+    }
+
+    .col25{
+    max-width: 25%;
+    }
+    .col33 {
+        max-width: 33.33%;
+    }
+    .col66 {
+        max-width: 66.66%;
+    }
+    .col75 {
+    max-width: 75%;
+    }
+    .img {
+        width: 100%;
+        height: initial!important;
+    }
+    .mright {
+        margin-right: 30px;
+    }
+.fwrap {
+    flex-wrap: wrap;
+}
+    article {
+        padding: 5em 1em;
+    }
+
+    article a {
+    padding-bottom: 50px;
+    
+}
+ 
+}
+
